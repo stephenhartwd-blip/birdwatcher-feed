@@ -1,0 +1,14 @@
+[
+  {
+    "id": "2025-12-19-boundary-bay-snowy-owl-01",
+    "name": "Snowy Owl",
+    "species": "Snowy Owl",
+    "info": "Reported perched near dunes early morning.",
+    "date": "2025-12-19",
+    "latitude": 49.013,
+    "longitude": -123.006,
+    "area": "Boundary Bay, BC, Canada",
+    "source": "https://en.wikipedia.org/wiki/Snowy_owl",
+    "behaviors": ["perched", "hunting"]
+  }
+]
